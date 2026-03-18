@@ -1,5 +1,5 @@
 [
-  {"username":"najat","password":"123"},
-  {"username":"cs50","password":"234"},
-  {"username":"najatcs50","password":"345"}
+  {"username":"user1","password":"123"},
+  {"username":"user2","password":"234"},
+  {"username":"user3","password":"345"}
 ]
